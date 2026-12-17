@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.topo {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    padding: 15px 30px;
+}
+
+.topo h1 {
+    text-align: left;
+    font-size: 27px;
+    font-weight: 500;
+    max-width: 350px;
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    background-color: #211b1e;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card .img {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.card .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.capa {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.conteudo {
+    max-width: 950px;
+    margin: 25px auto;
+    padding: 20px 30px;
+    text-align: left;
+}
+
+.conteudo h2 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.conteudo p {
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 18px;
+}
+
+.titulo-obra {
+    background-color: #32191c;
+    padding: 15px 20px;
+    text-align: left;
+}
+
+.titulo-obra h1 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.titulo-obra p {
+    font-size: 16px;
+}
+
+.informacoes a {
+    display: inline-block;
+    color: #713b3b;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.informacoes a:hover {
+    text-decoration: underline;
+}
+
+.banner-principal {
+    width: 100%;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.texto-banner {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.texto-banner h1 {
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+}
